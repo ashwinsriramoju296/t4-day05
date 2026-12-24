@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "record_ref": "SYN-FEED-1",
+  "feeder_class": "industrial",
+  "forecast_peak_load_mw": 180.0,
+  "reserve_margin_pct": 8.5,
+  "crew_available": true,
+  "critical_customers": 3,
+  "_note": "synthetic test fixture; not real client data"
+}
